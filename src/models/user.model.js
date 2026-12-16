@@ -26,12 +26,15 @@ const userSchema = new mongoose.Schema(
         },
         phone: {
             type: String,
+            default: ""
         },
         profileImage: {
-            type: String
+            type: String,
+            default: ""
         },
         isActive: {
-            type: Boolean
+            type: Boolean,
+            default: false
         }
     },
     {
@@ -39,5 +42,5 @@ const userSchema = new mongoose.Schema(
     }
 )
 
-const User =mongoose.model("User", userSchema)
+const User = mongoose.model("User", userSchema)
 export default User
